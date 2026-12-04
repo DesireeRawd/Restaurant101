@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make a Reservation | Mi Restuarante</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <header class="navbar">
+        <h2>Mi Restuarante ♡</h2>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="home.html#menu">Menu</a>
+            <a href="home.html#about">About</a>
+            <a href="reservation.html">Reservation</a>
+            <a href="payment.html">Payment</a>
+            <a href="home.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-section page-form-section">
+            <div class="form-heading">
+                <p class="welcome">WE SAVED YOU A SEAT</p>
+                <h1>Make a Reservation ♡</h1>
+                <p>Plan your visit! Fill out the form below and let us know when to expect you.</p>
+            </div>
+
+            <form class="custom-form" action="payment.html" method="get">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="guest-name">Full Name</label>
+                        <input type="text" id="guest-name" name="guest-name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guest-email">Email Address</label>
+                        <input type="email" id="guest-email" name="guest-email" placeholder="you@example.com" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="reservation-date">Date</label>
+                        <input type="date" id="reservation-date" name="reservation-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reservation-time">Time</label>
+                        <input type="time" id="reservation-time" name="reservation-time" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <select id="guests" name="guests" required>
+                            <option value="">Select guests</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5 Guests</option>
+                            <option value="6">6 Guests</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="occasion">Special Occasion</label>
+                        <select id="occasion" name="occasion">
+                            <option value="none">No special occasion</option>
+                            <option value="birthday">Birthday</option>
+                            <option value="anniversary">Anniversary</option>
+                            <option value="celebration">Celebration</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="requests">Special Requests</label>
+                    <textarea id="requests" name="requests" rows="4" placeholder="Let us know if you have any special requests..."></textarea>
+                </div>
+
+                <button type="submit" class="form-button">Continue to Payment</button>
+                <p class="demo-note">This is a student website demonstration. Submitting this form moves to the sample payment page; it does not make a real reservation.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <h2>Mi Restuarante ♡</h2>
+        <p>Good Food. Good Company. Great Memories.</p>
+        <p>Thank you for dining with us!</p>
+    </footer>
+</body>
+</html>

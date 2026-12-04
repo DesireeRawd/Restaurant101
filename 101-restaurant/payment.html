@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Information | Mi Restuarante</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <header class="navbar">
+        <h2>Mi Restuarante ♡</h2>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="home.html#menu">Menu</a>
+            <a href="home.html#about">About</a>
+            <a href="reservation.html">Reservation</a>
+            <a href="payment.html">Payment</a>
+            <a href="home.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-section payment-section page-form-section">
+            <div class="form-heading">
+                <p class="welcome">A SIMPLE AND EASY CHECKOUT</p>
+                <h1>Payment Information</h1>
+                <p>Enter the sample payment details below to complete the look of your checkout page.</p>
+            </div>
+
+            <form class="custom-form" action="home.html" method="get">
+                <div class="form-group">
+                    <label for="card-name">Name on Card</label>
+                    <input type="text" id="card-name" name="card-name" placeholder="Name as it appears on card" autocomplete="off" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="card-number">Card Number</label>
+                    <input type="text" id="card-number" name="card-number" placeholder="0000 0000 0000 0000" inputmode="numeric" maxlength="19" autocomplete="off" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="expiration">Expiration Date</label>
+                        <input type="text" id="expiration" name="expiration" placeholder="MM/YY" maxlength="5" autocomplete="off" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="security-code">Security Code (CVV)</label>
+                        <input type="password" id="security-code" name="security-code" placeholder="123" inputmode="numeric" maxlength="4" autocomplete="off" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="billing-zip">Billing ZIP Code</label>
+                    <input type="text" id="billing-zip" name="billing-zip" placeholder="ZIP Code" maxlength="10" autocomplete="off" required>
+                </div>
+
+                <p class="demo-note">Student project demo only. This form does not process payments. Do not enter real payment information.</p>
+                <button type="submit" class="form-button">Submit Sample Payment</button>
+            </form>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <h2>Mi Restuarante ♡</h2>
+        <p>Good Food. Good Company. Great Memories.</p>
+        <p>Thank you for dining with us!</p>
+    </footer>
+</body>
+</html>
