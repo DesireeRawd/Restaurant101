@@ -1,0 +1,81 @@
+
+/* Overall Page */
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: linear-gradient(135deg, #ffe4f1, #f0e1ff);
+    padding: 30px;
+    color: #713b75;
+}
+
+/* Page Heading */
+h1 {
+    text-align: center;
+    color: #a64d91;
+    font-size: 36px;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px #ffffff;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: #fff7fc;
+    border: 3px solid #d9a5dc;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(145, 75, 145, 0.15);
+}
+
+/* Table Headers */
+th {
+    background-color: #c78bc9;
+    color: white;
+    padding: 16px;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+/* Table Data */
+td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #f1c6e3;
+    color: #713b75;
+    font-size: 15px;
+}
+
+/* Alternating Rows */
+tr:nth-child(even) {
+    background-color: #fce8f5;
+}
+
+tr:nth-child(odd) {
+    background-color: #fff7fc;
+}
+
+/* Hover Effect */
+tbody tr:hover {
+    background-color: #f4d6f5;
+    transition: 0.3s;
+}
+
+/* Reservation Status Colors */
+.confirmed {
+    color: #38845a;
+    font-weight: bold;
+    background-color: #e0f5e6;
+}
+
+.pending {
+    color: #a66a18;
+    font-weight: bold;
+    background-color: #fff0ce;
+}
+
+.cancelled {
+    color: #c34c70;
+    font-weight: bold;
+    background-color: #ffe0e9;
+}
